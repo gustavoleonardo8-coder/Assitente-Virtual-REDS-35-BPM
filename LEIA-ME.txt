@@ -1,0 +1,6 @@
+DOCUMENTAÇÃO PRELIMINAR — NÃO É O ZIP DO PLUGIN
+
+Abra index.html para revisar as quatro páginas.
+Antes de hospedar: tratamento de e-mails de suporte confirmado pelo responsável: exclusão em até 30 dias após resolução, salvo obrigação legal de conservação. Antes de hospedar, definir hospedagem e práticas de logs, revisar os textos, obter aprovações de finalidade e de uso público das referências institucionais.
+Após aprovação dos textos, hospedar os arquivos HTML e CSS em serviço estático sob controle do desenvolvedor. Verificar os quatro URLs HTTPS, sem login, antes de inserir no cadastro do plugin.
+Nenhum site foi publicado. Nenhum plugin foi submetido ou alterado.
